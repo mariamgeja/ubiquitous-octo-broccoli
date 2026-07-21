@@ -1,0 +1,150 @@
+*{
+margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Nunito Sans', sans-serif;
+
+}
+
+body{
+font-family:'Nunito sans' , sans-serif;
+}
+
+.app-container{
+    display: flex;
+
+}
+
+.sidebar{
+    background-color: #222222;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    width: 300px;
+    height: auto;
+    padding-top: 35px;
+    padding-left: 24px;
+}
+.sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+    
+}
+
+.design-today{
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+    font-weight: 200;
+    letter-spacing: 0;
+    line-height: 30px;
+
+}
+
+.sidebar-menu-icon{
+
+padding-right: 15px;
+}
+.bold-design{
+font-weight: 900;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+.nav-link {
+    display: flex;
+    align-items: center;
+    padding: 12px 12px 12px 24px;
+    gap: 20px;
+  
+    color: #FFFFFF;
+    text-decoration: none;
+    line-height: 1;
+    font-weight: 200;
+    font-size: 14px;
+   
+}
+.nav-link:hover{
+    color: #fff;
+    background-color: rgba(33, 31, 31, 0.445);
+}
+
+.nav-link.active {
+    background-color: #FF2288;
+    color: #fff;
+    border-radius: 12px;
+    width: 200px;
+   
+   
+}
+.nav-icon {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    flex-shrink: 0;
+   
+    
+}
+ .following{
+    margin-top: auto;
+    margin-bottom: 5px;
+    padding-left: 24px;
+    
+ }
+
+.following-title{
+    font-size: 13px;
+    line-height: 16px;
+    letter-spacing: 0;
+    color: white;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.users {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-bottom: 10px;
+   
+     color:white;
+     line-height: 21px;
+       font-size: 12px;
+   
+     
+}
+
+.users li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  
+    cursor: pointer;
+
+}
+
+.users img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%; 
+    object-fit: cover;
+}
+.load-more {
+   
+    font-size: 12px;
+    color:white;
+    text-decoration: none;
+    padding-bottom: 25px;
+}
+
+
+
+
+
