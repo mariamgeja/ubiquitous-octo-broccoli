@@ -12,6 +12,7 @@ font-family:'Nunito sans' , sans-serif;
 
 .app-container{
     display: flex;
+    
 
 }
 
@@ -19,8 +20,8 @@ font-family:'Nunito sans' , sans-serif;
     background-color: #222222;
     display: flex;
     flex-direction: column;
-    flex-shrink: 0;
-    width: 300px;
+    
+    width:250px;
     height: auto;
     padding-top: 35px;
     padding-left: 24px;
@@ -68,11 +69,13 @@ font-weight: 900;
     line-height: 1;
     font-weight: 200;
     font-size: 14px;
+    transition: opacity 0.2s ease;
    
 }
 .nav-link:hover{
     color: #fff;
     background-color: rgba(33, 31, 31, 0.445);
+    opacity: 0.7;
 }
 
 .nav-link.active {
@@ -144,7 +147,122 @@ font-weight: 900;
     padding-bottom: 25px;
 }
 
+/* _______________________________ჰედერი_______________________________________ */
 
+.search-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;               
+    background-color: #F8F8F8;
+    padding: 10px 15px;
+    border-radius: 12px;
+    width: 400px;
+    margin-left: 20px;
+}
 
+.search-icon {
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+    flex-shrink: 0;
+  
+}
 
+.search-box input {
+    background: transparent;  
+    border: none;             
+    outline: none;            
+    color: #111111;
+}
+.search-box input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: black
+    font-size: 14px;
+    width: 100%;
+}
 
+.search-box input::placeholder {
+    color:#111111;
+}
+
+.search-icon {
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;          
+    width: 100%;
+    box-sizing: border-box;
+    gap: 220px;
+    padding-top: 20px;
+}
+.header-nav-bar{
+    display: flex;
+    
+    align-items: center;
+    gap: 20px;
+    padding-right: 20px;
+    
+}
+
+.go-pro {
+    color: #FF2288;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 19px;
+}
+
+.icon-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.icon-btn img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+}
+
+.profile-avatar {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;             
+    object-fit: cover;
+}
+
+.upload-btn {
+    width: 120px;
+    height: 50px;
+    background-color: #FF2288;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: 400;
+    font-size: 14px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.upload-btn:hover {
+    opacity: 0.7;
+}
