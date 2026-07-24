@@ -1,19 +1,16 @@
 @import url('animation.css');
 
-
 *{
 margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: 'Nunito Sans', sans-serif;
-    
+    scroll-behavior: smooth;
 
 }
-
 html{
     scroll-behavior: smooth;
 }
-
 
 body{
     margin: 0;
@@ -58,8 +55,8 @@ font-family:'Nunito sans' , sans-serif;
     display: flex;
     justify-content: space-between;
     align-items: center;
-   width: 100%;
-  
+    width: 100%;
+   
     align-items: center;
     margin-bottom: 50px;
     
@@ -76,8 +73,7 @@ font-family:'Nunito sans' , sans-serif;
 }
 
 .sidebar-menu-icon{
-padding-right: 8px;
-             
+padding-right: 10px;              
     cursor: pointer;
 
 }
@@ -185,7 +181,7 @@ font-weight: 900;
     padding-bottom: 0;
 }
 
-
+/* ______________________________________________________________________ */
 
 .search-box {
     display: flex;
@@ -281,8 +277,8 @@ header {
 }
 
 .profile-avatar {
-    width: 35px;
-    height: 35px;
+    width: 30px;
+    height: 30px;
     border-radius: 50%;             
     object-fit: cover;
 }
@@ -306,7 +302,7 @@ header {
   animation: fade 0.5s ease ;
 }
 
-
+/* ________________________________________________________ */
 
 .filters{
     display: flex;
@@ -348,7 +344,7 @@ border-radius: 12px;
     border-radius: 12px;
     
 }
-
+/* -_______________________________________________________________________________________- */
 
 .cards{
 
@@ -394,7 +390,7 @@ border-radius: 12px;
     line-height: 20px;
     letter-spacing: 0;
 }
-
+/* _____________________________ */
 .load-more{
     display: flex;
     justify-content: center;
@@ -419,7 +415,7 @@ border-radius: 12px;
 .load-more-btn:hover{
     animation: cardshover 0.3s;
 }
-
+/* ____________________________________________ */
 
 .top-designers{
   padding: 20px 40px;
@@ -445,7 +441,7 @@ font-weight: 600;
 }
 .designer-card {
     display: grid;
-   
+    
     grid-template-rows: auto 50px 35px 40px; 
     align-items: center;
     justify-items: center;
@@ -463,7 +459,7 @@ font-weight: 600;
 
 }
 .designer-card h3{
-    height: 40px;
+    min-height: 30px;
 color: #222222;
 font-size: 13px;
 letter-spacing: 0;
@@ -473,7 +469,7 @@ margin: 0 0 5px 0;
 }
 
 .designer-card p{
-    height: 30px;
+    min-height: 25px;
     font-size: 11px;
     color: #222222;
     font-weight: 200;
@@ -481,7 +477,6 @@ margin: 0 0 5px 0;
 }
 
 .designer-card button{
-    margin-top: auto;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -495,18 +490,16 @@ margin: 0 0 5px 0;
    align-items: center;
     cursor: pointer;
     height: 40px;
-    padding:0;
+    padding: 10px 20px;
     box-sizing: border-box;
-    line-height: 1;
 }
 
 .designer-card .following{
     background-color: #D8D8D8;
     color: #222222;
     font-weight: 400;
-
 }
-
+/* ________________________________________________________________________ */
 
 footer{
     margin-top: 40px;
@@ -595,7 +588,6 @@ font-size: 12px;
 }
 
 
-/*________________meore gverdi cxrili____________________-*/
 
 
 
@@ -612,15 +604,12 @@ font-size: 12px;
     overflow-x: auto;
 }
 
-
 .orders-row {
     display: flex;
     align-items: center;
-    padding: 20px 20px;
+    padding: 20px;
     border-bottom: 1px solid #F2F2F2;
-   
 }
-
 
 .orders-row .col {
     flex: 1; 
@@ -629,21 +618,14 @@ font-size: 12px;
     color: #AFAFAF;
 }
 
-
 .orders-header {
     border-bottom: 1px solid #F2F2F2;
-    
 }
 
 .orders-header .col {
     font-weight: 700;
     color: #222222;
 }
-
-
-
-
-
 
 .orders-row.gray-row {
     background-color: #F2F2F2;
@@ -654,12 +636,10 @@ font-size: 12px;
     color: #222222;
 }
 
-
 .orders-row.pink-row .col {
     color: #FF2288;
     font-weight: 600;
 }
-
 
 .orders-row:not(.orders-header):hover {
     transform: translateY(-2px);
@@ -671,16 +651,12 @@ font-size: 12px;
 
 
 
-
-
-
 @media (max-width: 1024px) {
-
+   
     .cards {
         grid-template-columns: repeat(2, 1fr) !important;
         gap: 20px;
     }
-
 
     .top-designers-profiles {
         grid-template-columns: repeat(3, 1fr) !important;
@@ -711,11 +687,9 @@ font-size: 12px;
         padding: 20px !important;
     }
 
-    .following {
-        display: none;
-    }
-
     
+
+ 
     header {
         flex-direction: column !important;
         align-items: stretch !important;
@@ -733,6 +707,7 @@ font-size: 12px;
     }
 
    
+    
     .filters {
         flex-direction: column !important;
         align-items: flex-start !important;
@@ -746,25 +721,25 @@ font-size: 12px;
         white-space: nowrap;
     }
 
-    
+   
     .cards {
         grid-template-columns: 1fr !important;
         padding: 15px 0 !important;
     }
 
-    
+   
     .top-designers-profiles {
         grid-template-columns: repeat(2, 1fr) !important;
     }
 
-    
+  
     .orders-section {
         padding: 20px 10px !important;
     }
 
     .orders-container {
-        overflow-x: auto !important; 
-        
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch;
     }
 
     .orders-row {
@@ -776,9 +751,9 @@ font-size: 12px;
         font-size: 10px !important;
     }
 
-   
+ 
     .footer-container {
-        grid-template-columns: 1fr !important;
+        grid-template-columns: 1fr !important; 
         gap: 25px !important;
     }
 
